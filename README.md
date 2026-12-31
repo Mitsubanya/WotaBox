@@ -1,7 +1,7 @@
 # WotaBox
 
-> **[进入 WotaBox FX v23，查看源码与使用说明 →](https://github.com/Mitsubanya/WotaBox/tree/fx-v16#readme)**
-> 支持视频合集选集、双视频同步播放和多人舞台编排。下方保留原版 WotaBox 说明。
+> **[进入 WotaBox FX v24，查看源码与使用说明 →](https://github.com/Mitsubanya/WotaBox/tree/fx-v16#readme)**
+> 可直接导入已下载的视频，或为合集里导入失败的分集选取本地文件。下方保留原版 WotaBox 说明。
 
 > 🌐 **在线使用**：<https://wotabox.pages.dev>
 > 📦 **安卓安装包**：<https://github.com/Shimatu373/WotaBox/releases>
